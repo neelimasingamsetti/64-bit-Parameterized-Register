@@ -1,4 +1,4 @@
-module calculator #(parameter WIDTH=64)(
+module register #(parameter WIDTH=64)(
   input [WIDTH-1:0] opA,
   input [WIDTH-1:0] opB,
   input [4:0] sel,
