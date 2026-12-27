@@ -1,4 +1,4 @@
-module calculator_tb #(parameter WIDTH=64);
+module register_tb #(parameter WIDTH=64);
   reg [WIDTH-1:0] opA;
   reg [WIDTH-1:0] opB;
   reg [4:0] sel;
@@ -11,7 +11,7 @@ module calculator_tb #(parameter WIDTH=64);
   wire div_by_zero;
   always #5 clk=~clk;
   
-  calculator DUT(
+  register DUT(
     .opA(opA),
     .opB(opB),
     .sel(sel),
