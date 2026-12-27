@@ -1,8 +1,8 @@
-# Calc_64 – Parameterized 64-Bit Calculator in Verilog HDL
+# Reg_64 – Parameterized 64-Bit Register in Verilog HDL
 
 ## Overview
 
-Calc_64 is a parameterized 64-bit calculator designed and implemented using Verilog HDL. The design supports a wide range of arithmetic, logical, and shift operations while providing status flags for result validation and error detection.
+Reg_64 is a parameterized 64-bit register designed and implemented using Verilog HDL. The design supports a wide range of arithmetic, logical, and shift operations while providing status flags for result validation and error detection.
 
 The project demonstrates RTL design concepts, combinational and sequential logic implementation, arithmetic unit design, and verification using a dedicated testbench.
 
@@ -48,7 +48,7 @@ The project demonstrates RTL design concepts, combinational and sequential logic
 ## Module Interface
 
 ```verilog
-module calculator #(parameter WIDTH = 64)(
+module register #(parameter WIDTH = 64)(
     input  [WIDTH-1:0] opA,
     input  [WIDTH-1:0] opB,
     input  [4:0]       sel,
@@ -117,14 +117,14 @@ The design was verified using a dedicated Verilog testbench covering:
 ## Project Files
 
 ```
-Calc_64/
+reg_64/
 │
-├── calc_64.v
-├── Calc_64tb.v
-├── Calc_64 Waveform.v.png
-├── Calc_64 WF Questa.png
-├── Calc_64 Schematic.v.png
-└── Calc_64 Elaborated.v.png
+├── reg_64.v
+├── reg_64tb.v
+├── reg_64 Waveform.v.png
+├── reg_64 WF Questa.png
+├── reg_64 Schematic.v.png
+└── reg_64 Elaborated.v.png
 ```
 
 ---
